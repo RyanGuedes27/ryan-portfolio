@@ -37,6 +37,10 @@ scripts/deploy.sh
 A primeira execução leva cerca de 10 minutos (certificado e CloudFront). As
 seguintes só enviam os arquivos alterados e limpam o cache do CloudFront.
 
+O primeiro deploy (16/12/2026) foi feito pelo conector da AWS no Claude, sem a AWS CLI:
+a stack foi criada direto do template e os arquivos subiram por links assinados do S3,
+com o mesmo `Content-Type` e `Cache-Control` que o `deploy.sh` usa.
+
 Para publicar em outro subdomínio: `DOMAIN=outro.wrgdev.com STACK=outro-nome scripts/deploy.sh`.
 
 ## Ver localmente
