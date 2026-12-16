@@ -1,0 +1,103 @@
+.other-demo{display:inline-block;color:#8ec4ff;letter-spacing:-.015em;text-decoration:underline;text-decoration-color:#518ad4aa;text-underline-offset:4px;margin:-4px 0 22px}
+.other-demo:hover{color:white}
+article .pill+a.pill{margin-left:12px}
+.studio{grid-template-columns:minmax(0,37%) minmax(0,59%)}
+.studio .context{margin-bottom:19px}
+.studio-steps{display:grid;gap:3px}
+.studio-steps button{
+  padding:10px 14px;display:flex;align-items:center;gap:17px;text-align:left;
+  border-left:2px solid var(--stroke);border-radius:0 12px 12px 0;
+  color:var(--muted);letter-spacing:-.014em;transition:background .25s,border-color .25s
+}
+.studio-steps strong{display:block;font-weight:555;font-size:1.055rem;color:#f6faff}
+.studio-steps small{font-size:.96rem;display:block;margin-top:3px}
+.studio-steps button:hover{background:#11274b7d}
+.studio-steps button[aria-pressed=true]{background:linear-gradient(90deg,#3759f543,transparent);border-color:#80adff}
+.studio-steps button[aria-pressed=true] svg{color:#84caff}
+.studio-steps svg{width:23px;height:23px}
+.studio-deck{
+  --inset:clamp(18px,2.2vw,34px);
+  border-radius:22px;border:1px solid #b0d2ff30;overflow:hidden;
+  padding:0 var(--inset) 24px;min-width:0;
+  background:radial-gradient(ellipse at 30% 0,#20459452,transparent 60%),linear-gradient(132deg,#0c1b38,#09142a);
+  box-shadow:0 20px 85px #0106143b
+}
+.studio-deck .chat-top{border:none;gap:8px}
+.studio-brand,#studio-play{display:inline-flex;align-items:center}
+.studio-brand{font-weight:580;letter-spacing:-.04em;font-size:1.17rem;gap:9px}
+.studio-brand b{display:grid;place-items:center;font-size:.885rem;background:linear-gradient(145deg,#6295ff,#1842ff);width:31px;height:31px;border-radius:9px;letter-spacing:-.09em;padding-right:2px}
+#studio-play{justify-content:center;gap:7px;font-size:.91rem;letter-spacing:-.01em;padding:8px 12px;border:1px solid #acceff40;border-radius:10px;font-weight:510;white-space:nowrap}
+#studio-play:hover{background:#a2caff1c}
+#studio-play svg{width:16px;height:16px}
+.studio-progress{display:flex;gap:5px;margin-bottom:20px}
+.studio-progress i{height:3px;flex:1;background:#91bfff26;border-radius:4px}
+.studio-progress .lit{background:#6aabff;box-shadow:0 0 10px #3080ff66}
+@media(max-width:1050px){
+  .studio{grid-template-columns:35% 62%}
+  .studio-steps button{gap:12px;padding:9px 10px}
+}
+@media(max-width:800px){
+  .studio{grid-template-columns:minmax(0,1fr)}
+  .studio-deck{width:min(100%,600px);justify-self:center}
+  .studio-steps{grid-template-columns:repeat(3,1fr);gap:6px}
+  .studio-steps button{padding:11px 0;justify-content:center;gap:8px;border:1px solid var(--stroke);border-radius:10px}
+  .studio-steps small{display:none}
+  .studio-steps strong{font-size:.93rem}
+  .studio-steps svg{width:17px;height:17px}
+  .studio-steps button[aria-pressed=true]{background:#2558ad55}
+}
+@media(max-width:500px){
+  .studio-brand{font-size:1rem;gap:6px}
+  .studio-brand b{width:25px;height:25px;font-size:.76rem;border-radius:7px}
+  .studio-deck{--inset:15px;border-radius:17px;padding-bottom:18px}
+  #studio-play{padding:8px;font-size:.85rem;gap:5px}
+  .studio-steps button{gap:5px}
+  .studio-steps strong{font-size:.85rem}
+  article .pill+a.pill{margin:10px 0 0}
+  article a.pill{display:flex;width:100%;font-size:.91rem;padding-inline:10px}
+}
+@media(max-width:375px){
+  .studio-steps button{flex-direction:column}
+  .studio-brand b{display:none}
+}
+.studio-deck{container-type:inline-size}
+.orchard{height:clamp(334px,59cqw,400px);position:relative;isolation:isolate;background:radial-gradient(ellipse at top,#124a9a47,transparent 68%)}
+.branches{position:absolute;inset:0;width:100%;height:100%;stroke-width:1.45;z-index:-1}
+.branches path{vector-effect:non-scaling-stroke}
+.branches .link{stroke:#28466e}
+.branches .ray{opacity:0}
+.branches .live .link{stroke:#489aff;stroke-width:1.85}
+.branches .live .ray{stroke:#9ffcff;stroke-dasharray:13 100;stroke-width:2.8;animation:send-work .76s linear both}
+@keyframes send-work{0%{opacity:0;stroke-dashoffset:15}22%,92%{opacity:1}100%{opacity:0;stroke-dashoffset:-100}}
+.studio-deck[data-running="false"] .live .ray{animation:none}
+.producer,.specialist{position:absolute;display:flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;letter-spacing:-.02em}
+.producer{top:0;height:17%;left:50%;transform:translateX(-50%);min-width:164px;font-size:1.03rem;font-weight:600;background:linear-gradient(140deg,#3577ff,#1745a8);border:1px solid #75baff;box-shadow:inset 0 1px 0 #c2f1ff44,0 0 25px #2789ff4a}
+.producer small{display:block;font-weight:420;font-size:.8rem;color:#dfedff}
+.producer svg{width:25px;height:25px}
+.division{position:absolute;top:31.5%;transform:translate(-50%,-50%);color:#b6caf5;font-size:.87rem;letter-spacing:-.01em;font-weight:530}
+.specialist{top:0;width:28.4%;height:15.8%;transform:translateY(-50%);padding:4px 7px;color:#c3d3ef;border:1px solid #345077;background:linear-gradient(125deg,#142e50,#0d203d);font-weight:480;font-size:.94rem;line-height:1.12;transition:background .16s,border-color .16s,box-shadow .18s}
+.specialist svg{width:19px;height:19px;color:#94bafa}
+.specialist:hover{border-color:#83b2ff;color:white}
+.specialist[aria-pressed=true]{color:white;background:linear-gradient(115deg,#164dab,#123568);border-color:#6ccaff;box-shadow:0 0 18px #2982ff4f,inset 0 0 12px #2278fb38}
+.specialist[aria-pressed=true] svg{color:#93ffff}
+.studio-deck[data-view="8"] .producer{background:linear-gradient(120deg,#117369,#15498b);border-color:#79f5de}
+#studio-output{border-top:1px solid var(--stroke);margin-top:14px;padding-top:16px;min-height:128px}
+#studio-output h3{font-weight:575;font-size:1.17rem;letter-spacing:-.024em}
+#studio-output p{margin-top:6px;line-height:1.48;color:#c1d1eb;letter-spacing:-.01em}
+@container (max-width:540px){
+  .orchard{height:365px}
+  .specialist{font-size:.875rem;gap:4px;flex-direction:column;padding:2px 3px}
+  .specialist svg{width:16px;height:16px}
+  #studio-output{min-height:144px}
+}
+@container (max-width:385px){
+  .orchard{height:398px}
+  .specialist{font-size:.825rem;padding:2px}
+  .division{font-size:.78rem}
+  .producer{min-width:146px}
+  #studio-output{min-height:166px}
+}
+@container (max-width:290px){
+  .specialist{font-size:.765rem;letter-spacing:-.04em}
+  .division{font-size:.76rem}
+}

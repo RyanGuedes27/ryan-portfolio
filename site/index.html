@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050e1f">
+<title>Ryan Guedes — Engenheiro de Software e IA</title>
+<meta name="description" content="Portfólio de Ryan Guedes, engenheiro de software em Belo Horizonte. Projetos web e mobile, inteligência artificial e orquestração de sistemas multiagente.">
+<link rel="icon" href="assets/ryan.svg">
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="marca.css">
+<link rel="stylesheet" href="marinho.css">
+<link rel="stylesheet" href="oasis.css">
+<link rel="stylesheet" href="simulacoes.css">
+<style>:where(.aura){display:none}</style>
+<link rel="stylesheet" href="aurora.css">
+<script src="aurora.js" defer></script>
+<script src="app.js" defer></script>
+<script src="motion.js" defer></script>
+
+</head>
+<body id="inicio">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.25" y="4.8" width="19.5" height="14.4" rx="3"/><path d="m3.2 6.5 7.6 5.7a2 2 0 0 0 2.4 0l7.6-5.7"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9.4v9.8h3.1V9.4H5Zm1.5-4.9a1.81 1.81 0 1 0 0 3.62 1.81 1.81 0 0 0 0-3.62ZM10.2 9.4v9.8h3.1V14c0-1.55.67-2.22 1.8-2.22 1.24 0 1.56.92 1.56 2.29v5.13h3.1v-5.63c0-2.86-1-4.43-3.6-4.43-1.38 0-2.43.73-2.97 1.58V9.4Z"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5q0-2-2-2H5Q3 3 3 5v8q0 2 2 2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8q0-2 1.8-1L21 11q1.5 1 0 2L7.8 20.2Q6 21.2 6 19.2Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 .7 6M4 4v6h6"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5a9 9 0 1 1 16.5-4.5ZM8.5 10h7m-7 4H13"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></symbol>
+<symbol id="done" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8 8l13 12M8 16 21 4"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6m4-9v12m5-15v18m5-14v10m4-7v4"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M14 5l5 5M3 21l5-1L21 7c1.5-2-2-6-4-5L4 15Z"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="M16 10l6-4v12l-6-4"/></symbol>
+<symbol id="design" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10V8h8v2M12 8v8m-2 0h4"/></symbol>
+<symbol id="art" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 6-5 3 3 3-4 5 5"/></symbol>
+<symbol id="mix" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h3m4 0h11"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></symbol>
+<symbol id="music" viewBox="0 0 24 24"><path d="M8 17V6l12-3v12M8 10l12-3"/><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></symbol>
+<symbol id="director" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="2"/><path d="M12 8v5M5 16v-3h14v3"/><rect x="2" y="16" width="6" height="6" rx="1.5"/><rect x="16" y="16" width="6" height="6" rx="1.5"/></symbol>
+</svg>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="wrap">
+<a class="brand" href="#inicio" aria-label="Ryan Guedes, início"><img src="assets/ryan.svg" alt="" width="37" height="32">Ryan Guedes</a>
+<nav id="nav" aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#agentes">Agentes de IA</a><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a></nav>
+<a href="#contato" class="pill small"><svg><use href="#mail"/></svg>Contato</a>
+<button class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg><use href="#list"/></svg></button>
+</header>
+<main id="conteudo">
+<section class="hero aura-hero" aria-labelledby="name">
+<div class="intro wrap">
+<h1 id="name">Agentes de IA<br> <span>e software sob medida</span></h1>
+<p class="bio">Orquestro agentes de IA para agendar aulas na <a href="#agentes">Noctor</a> e produzir vídeos no <a href="#oasis">Estúdio Oasis</a>. Crio aplicações web e mobile com React e React Native.</p>
+<div class="actions">
+<a class="pill solid" href="#projetos">Ver projetos<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+<a class="social" href="https://www.linkedin.com/in/ryanguedes/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+</div>
+</div>
+<div class="aura" aria-hidden="true"><canvas></canvas></div>
+</section>
+<div class="wrap">
+<section id="projetos" class="block">
+<div class="heading">
+<h2>Projetos em destaque</h2>
+<div class="switch" role="group" aria-label="Visualização dos projetos">
+<button aria-label="Ver em grade" title="Grade" aria-pressed="true" data-mode="grid"><svg><use href="#grid"/></svg></button>
+<button aria-label="Ver em lista" title="Lista" aria-pressed="false" data-mode="list"><svg><use href="#list"/></svg></button>
+</div>
+</div>
+<div id="work" class="projects">
+<button class="project" data-project="noctor" aria-haspopup="dialog">
+<span class="cover noctor" aria-hidden="true"><span class="noctor-logo"><svg viewBox="0 0 68 55"><path stroke="white" d="M5 36 14 17Q19 6 24 17L39 43Q44 52 49 42L63 13M19 42 26 29M42 26 49 12" fill="none" stroke-width="8" stroke-linecap="round"/></svg>Noctor</span></span>
+<span class="project-info"><strong>Noctor</strong><span>IA conversacional e agendamento</span></span><span class="more">Ver projeto</span>
+</button>
+<button class="project" data-project="tennis" aria-haspopup="dialog">
+<span class="cover tennis-app" aria-hidden="true"><img src="assets/fast.svg" width="168" height="55" alt=""></span>
+<span class="project-info"><strong>Fast Tennis</strong><span>Aplicativo iOS e Android</span></span><span class="more">Ver projeto</span>
+</button>
+<button class="project" data-project="oasis" aria-haspopup="dialog">
+<span class="cover oasis" aria-hidden="true"><span class="oasis-logo"><b>SO</b>studiooasis</span></span>
+<span class="project-info"><strong>Estúdio Oasis</strong><span>Produção de vídeo com agentes de IA</span></span><span class="more">Ver projeto</span>
+</button>
+</div>
+</section>
+<div class="demo-zone">
+<div class="signal-field" aria-hidden="true">
+  <svg viewBox="0 0 1600 1300" preserveAspectRatio="none" focusable="false">
+    <defs>
+      <path id="beam-route" pathLength="1000" vector-effect="non-scaling-stroke" d="M-60 135 C180 146 40 553 400 551 S820 88 1220 100 C1620 112 1650 440 1317 536 C1031 619 618 615 282 726 C-37 831 15 1114 325 1157 C696 1208 900 744 1275 802 S1435 1140 1660 1192"/>
+    </defs>
+    <use href="#beam-route" class="wire"/>
+    <use href="#beam-route" class="pulse mist"/>
+    <use href="#beam-route" class="pulse trail"/>
+    <use href="#beam-route" class="pulse glow"/>
+    <use href="#beam-route" class="pulse tip"/>
+  </svg>
+</div>
+<section id="agentes" class="block demo" aria-labelledby="demo-name">
+<div class="explain">
+<p class="kicker">Noctor · Simulação</p>
+<h2 id="demo-name">Orquestração de agentes de IA</h2>
+<p class="context">Em um sistema <span lang="en">multi-agent</span>, o orquestrador decide qual agente chamar e compartilha o contexto da conversa. Veja como isso funciona ao marcar uma aula pelo WhatsApp.</p>
+<a class="other-demo" href="#oasis">Ver também a produção de vídeos da Oasis</a>
+<div class="stages" role="group" aria-label="Etapas da simulação">
+<button type="button" aria-controls="conversa" aria-pressed="true"><svg><use href="#chat"/></svg><span><strong>Atendimento</strong>Identifica o nível e o horário desejado.</span></button>
+<button type="button" aria-controls="conversa" aria-pressed="false"><svg><use href="#calendar"/></svg><span><strong>Agenda</strong>Procura uma turma com vaga.</span></button>
+<button type="button" aria-controls="conversa" aria-pressed="false"><svg><use href="#done"/></svg><span><strong>Confirmação</strong>Reserva a vaga após a resposta do aluno.</span></button>
+</div>
+</div>
+<div class="chatbox">
+<div class="chat-top"><span class="noctor-mark"><svg viewBox="0 0 68 55"><path d="M5 36 14 17Q19 6 24 17L39 43Q44 52 49 42L63 13M19 42 26 29M42 26 49 12" stroke-width="8"/></svg>Noctor</span><button type="button" id="playback"><svg aria-hidden="true"><use href="#play"/></svg><span>Reproduzir</span></button></div>
+<div class="chat-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="conversa" class="conversation" aria-live="off" aria-label="Exemplo de uma reserva no WhatsApp">
+<p class="outbound" data-phase="0"><span>Aluno </span>Tem pilates amanhã depois das 18h?</p>
+<p data-phase="0"><span>Noctor </span>É sua primeira aula?</p>
+<p class="outbound" data-phase="0"><span>Aluno </span>Sim, sou iniciante.</p>
+<p data-phase="1"><span>Noctor </span>Temos uma vaga para iniciantes às 19h.</p>
+<p class="outbound" data-phase="2"><span>Aluno </span>Quero essa vaga!</p>
+<p data-phase="2" class="confirmed"><span>Noctor </span>Aula confirmada para amanhã às 19h.</p>
+</div>
+</div>
+</section>
+<section class="block demo studio" id="oasis" aria-labelledby="studio-heading">
+  <div class="explain">
+    <p class="kicker">Estúdio Oasis · Simulação</p>
+    <h2 id="studio-heading">Do vídeo bruto ao Reel</h2>
+    <p class="context">Uma professora gravou uma aula de inglês sobre como pedir café. O produtor distribui o trabalho entre nove agentes de IA. Selecione um agente na árvore para ver sua tarefa.</p>
+    <div class="studio-steps" role="group" aria-label="Etapas da produção do Estúdio Oasis">
+      <button type="button" aria-pressed="true" aria-controls="studio-preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6m4-9v12m5-15v18m5-14v10m4-7v4"/></svg>
+        <span><strong>Análise</strong><small>Transcrição, pausas e posição do rosto</small></span>
+      </button>
+      <button type="button" aria-pressed="false" aria-controls="studio-preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l5 5M3 21l5-1L21 7c1.5-2-2-6-4-5L4 15Z"/></svg>
+        <span><strong>Roteiro</strong><small>Abertura e seleção dos melhores trechos</small></span>
+      </button>
+      <button type="button" aria-pressed="false" aria-controls="studio-preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 6-5 3 3 3-4 5 5"/></svg>
+        <span><strong>Imagem</strong><small>Enquadramento, legendas e cenas de apoio</small></span>
+      </button>
+      <button type="button" aria-pressed="false" aria-controls="studio-preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8 8l13 12M8 16 21 4"/></svg>
+        <span><strong>Edição</strong><small>Montagem, efeitos sonoros e revisão do corte</small></span>
+      </button>
+      <button type="button" aria-pressed="false" aria-controls="studio-preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v12M8 10l12-3"/><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg>
+        <span><strong>Som</strong><small>Composição e mixagem da trilha</small></span>
+      </button>
+      <button type="button" aria-pressed="false" aria-controls="studio-preview">
+        <svg aria-hidden="true"><use href="#done"/></svg>
+        <span><strong>Entrega</strong><small>Revisão final, vídeo e copy para o post</small></span>
+      </button>
+    </div>
+  </div>
+  <div class="studio-deck" data-view="0">
+    <div class="chat-top">
+      <span class="studio-brand"><b aria-hidden="true">SO</b>Estúdio Oasis</span>
+      <button type="button" id="studio-play"><svg aria-hidden="true"><use href="#play"/></svg><span>Reproduzir</span></button>
+    </div>
+    <div class="studio-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div id="studio-preview">
+      <div class="orchard" role="group" aria-label="Produtor e nove agentes do Estúdio Oasis">
+      <div class="producer"><svg aria-hidden="true"><use href="#director"/></svg><span>Produtor<small>Orquestrador</small></span></div>
+      <svg class="branches" aria-hidden="true" viewBox="0 0 600 342" preserveAspectRatio="none">
+        <g data-branch="analista"><path class="link" d="M300 56V68Q300 78 290 78H110Q100 78 100 88V99 M100 120V122Q100 130 92 130H14Q5 130 5 139V157Q5 166 14 166H29"/><path class="ray" pathLength="100" d="M300 56V68Q300 78 290 78H110Q100 78 100 88V99 M100 120V122Q100 130 92 130H14Q5 130 5 139V157Q5 166 14 166H29"/></g>
+        <g data-branch="roteiro"><path class="link" d="M300 56V68Q300 78 290 78H110Q100 78 100 88V99 M100 120V122Q100 130 92 130H14Q5 130 5 139V225Q5 234 14 234H29"/><path class="ray" pathLength="100" d="M300 56V68Q300 78 290 78H110Q100 78 100 88V99 M100 120V122Q100 130 92 130H14Q5 130 5 139V225Q5 234 14 234H29"/></g>
+        <g data-branch="editor"><path class="link" d="M300 56V68Q300 78 290 78H110Q100 78 100 88V99 M100 120V122Q100 130 92 130H14Q5 130 5 139V293Q5 302 14 302H29"/><path class="ray" pathLength="100" d="M300 56V68Q300 78 290 78H110Q100 78 100 88V99 M100 120V122Q100 130 92 130H14Q5 130 5 139V293Q5 302 14 302H29"/></g>
+        <g data-branch="imagem"><path class="link" d="M300 56V99 M300 120V122Q300 130 292 130H214Q205 130 205 139V157Q205 166 214 166H229"/><path class="ray" pathLength="100" d="M300 56V99 M300 120V122Q300 130 292 130H214Q205 130 205 139V157Q205 166 214 166H229"/></g>
+        <g data-branch="designer"><path class="link" d="M300 56V99 M300 120V122Q300 130 292 130H214Q205 130 205 139V225Q205 234 214 234H229"/><path class="ray" pathLength="100" d="M300 56V99 M300 120V122Q300 130 292 130H214Q205 130 205 139V225Q205 234 214 234H229"/></g>
+        <g data-branch="arte"><path class="link" d="M300 56V99 M300 120V122Q300 130 292 130H214Q205 130 205 139V293Q205 302 214 302H229"/><path class="ray" pathLength="100" d="M300 56V99 M300 120V122Q300 130 292 130H214Q205 130 205 139V293Q205 302 214 302H229"/></g>
+        <g data-branch="revisor"><path class="link" d="M300 56V68Q300 78 310 78H490Q500 78 500 88V99 M500 120V122Q500 130 492 130H414Q405 130 405 139V157Q405 166 414 166H429"/><path class="ray" pathLength="100" d="M300 56V68Q300 78 310 78H490Q500 78 500 88V99 M500 120V122Q500 130 492 130H414Q405 130 405 139V157Q405 166 414 166H429"/></g>
+        <g data-branch="trilha"><path class="link" d="M300 56V68Q300 78 310 78H490Q500 78 500 88V99 M500 120V122Q500 130 492 130H414Q405 130 405 139V225Q405 234 414 234H429"/><path class="ray" pathLength="100" d="M300 56V68Q300 78 310 78H490Q500 78 500 88V99 M500 120V122Q500 130 492 130H414Q405 130 405 139V225Q405 234 414 234H429"/></g>
+        <g data-branch="mix"><path class="link" d="M300 56V68Q300 78 310 78H490Q500 78 500 88V99 M500 120V122Q500 130 492 130H414Q405 130 405 139V293Q405 302 414 302H429"/><path class="ray" pathLength="100" d="M300 56V68Q300 78 310 78H490Q500 78 500 88V99 M500 120V122Q500 130 492 130H414Q405 130 405 139V293Q405 302 414 302H429"/></g>
+      </svg>
+      <span class="division" style="left:16.6667%">Edição</span>
+      <span class="division" style="left:50.0000%">Imagem</span>
+      <span class="division" style="left:83.3333%">Finalização</span>
+      <button type="button" class="specialist" data-agent="analista" style="left:3.6667%;top:48.5380%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#sound"/></svg><span>Analista</span></button>
+      <button type="button" class="specialist" data-agent="roteiro" style="left:3.6667%;top:68.4211%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#pen"/></svg><span>Roteirista</span></button>
+      <button type="button" class="specialist" data-agent="editor" style="left:3.6667%;top:88.3041%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#edit"/></svg><span>Editor</span></button>
+      <button type="button" class="specialist" data-agent="imagem" style="left:37.0000%;top:48.5380%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#camera"/></svg><span>Diretor de imagem</span></button>
+      <button type="button" class="specialist" data-agent="designer" style="left:37.0000%;top:68.4211%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#design"/></svg><span>Designer</span></button>
+      <button type="button" class="specialist" data-agent="arte" style="left:37.0000%;top:88.3041%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#art"/></svg><span>Diretor de arte</span></button>
+      <button type="button" class="specialist" data-agent="revisor" style="left:70.3333%;top:48.5380%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#done"/></svg><span>Revisor</span></button>
+      <button type="button" class="specialist" data-agent="trilha" style="left:70.3333%;top:68.4211%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#music"/></svg><span>Compositor</span></button>
+      <button type="button" class="specialist" data-agent="mix" style="left:70.3333%;top:88.3041%" aria-controls="studio-output" aria-pressed="false"><svg aria-hidden="true"><use href="#mix"/></svg><span>Mixador</span></button>
+    </div>
+    <div id="studio-output" aria-live="off">
+      <h3>Analista</h3>
+      <p>Localiza a fala, as pausas e o rosto da professora.</p>
+    </div>
+    </div>
+  </div>
+</section>
+</div>
+<section id="sobre" class="block split">
+<div><h2>Sobre mim</h2><p class="city"><svg><use href="#pin"/></svg>Belo Horizonte, MG</p></div>
+<div class="text"><p>Sou desenvolvedor com foco em produto. Para decidir o que construir, começo ouvindo quem vai usar.</p>
+<p>Na Fast Tennis, converso com os franqueados sobre o que funciona e o que atrapalha a rotina das unidades. Essas conversas me ajudam a definir, junto com o time, quais melhorias entram na próxima versão do aplicativo.</p>
+<p>Reconstruí o app em React Native, da arquitetura à publicação nas lojas. Hoje, os alunos podem agendar aulas, consultar créditos e gerenciar pagamentos pelo celular. O aplicativo chegou a 1.700 usuários ativos por dia.</p>
+<p>Também desenvolvo sistemas com múltiplos agentes de IA. Na Noctor, eles compartilham o contexto da conversa para agendar aulas. No Estúdio Oasis, trabalham em paralelo na produção de vídeos.</p>
+<ul class="tech"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Vue</li><li>Agentes de IA</li></ul></div>
+<section class="feedback" aria-labelledby="feedback-title">
+  <div class="feedback-intro">
+    <h3 id="feedback-title">O que dizem os franqueados</h3>
+    <p>Trechos de uma mensagem sobre a pesquisa de satisfação (NPS) da Fast Tennis.</p>
+    <img class="feedback-shot" src="assets/nps/contexto.png" width="800" height="380" loading="lazy" alt="O sinal de maior valor em pesquisas é sempre o que é falado sem ser perguntado. Nesse último NPS tivemos vários franqueados agradecendo o Ryan por nome.">
+  </div>
+  <div class="feedback-prints">
+    <div class="feedback-shot" role="img" aria-label="“Sempre me agradou muito, mas fui surpreendido positivamente com a entrada do Ryan. Tem tirado muitos coelhos da cartola.”">
+      <img src="assets/nps/evolucao.png" width="800" height="214" loading="lazy" alt="">
+      <div class="feedback-line">
+        <img src="assets/nps/fim.png" width="472" height="54" loading="lazy" alt="">
+        <img src="assets/nps/borda.png" width="102" height="54" loading="lazy" alt="">
+      </div>
+    </div>
+    <img class="feedback-shot" src="assets/nps/retorno.png" width="800" height="272" loading="lazy" alt="“Melhorou muito! Vem crescendo, otimizando as informações e querendo saber nossa opinião sobre as funções do aplicativo. Ryan é ótimo!”">
+  </div>
+</section>
+</section>
+<section id="experiencia" class="block split">
+<h2>Experiência</h2>
+<div class="jobs"></div>
+</section>
+<footer id="contato" class="block">
+<div class="foot-top contact">
+  <h2>Vamos conversar<span>?</span></h2>
+  <p>Tem um projeto em mente ou uma oportunidade? Vamos trocar uma ideia.</p>
+  <div class="address">
+    <a href="mailto:ryanguedespf@gmail.com">ryanguedespf@gmail.com</a>
+    <button aria-label="Copiar e-mail" title="Copiar e-mail" class="copy"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+    <small role="status"></small>
+  </div>
+  <div class="contact-links">
+    <a href="https://www.linkedin.com/in/ryanguedes/" target="_blank" rel="noopener noreferrer">
+      <svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+    <a href="https://github.com/RyanGuedes27" target="_blank" rel="noopener noreferrer">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.55 11.55 0 0 0-3.65 22.52c.58.1.79-.25.79-.56v-2.17c-3.22.7-3.89-1.37-3.89-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.11-.75.41-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.44-2.71 5.41-5.29 5.7.42.36.79 1.06.79 2.14v3.2c0 .31.21.67.8.56A11.55 11.55 0 0 0 12 .7Z"/></svg>GitHub
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+  </div>
+</div>
+<div class="foot-bottom"><span>© 2026 Ryan Guedes</span><a href="#inicio">Voltar ao topo</a></div>
+</footer>
+</div>
+</main>
+<dialog aria-labelledby="project-name"><div class="modal"><button class="close" aria-label="Fechar projeto" autofocus><svg><use href="#close"/></svg></button><div class="art"></div><article></article></div></dialog>
+</body></html>

@@ -1,0 +1,8 @@
+<svg width="42" height="36" viewBox="0 0 42 36" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="blue" x2=".35" y2="1"><stop stop-color="#a2e6ff"/><stop offset=".5" stop-color="#5aa6ff"/><stop offset="1" stop-color="#2371ff"/></linearGradient>
+<linearGradient id="fold" x2=".45" y2="1"><stop stop-color="#317df2"/><stop offset="1" stop-color="#92d9ff"/></linearGradient>
+</defs>
+<path fill="url(#blue)" d="M0 33 15.5 3H26L10.4 33z"/>
+<path fill="url(#fold)" d="M16 33 31.5 3H42L26.4 33z"/>
+</svg>

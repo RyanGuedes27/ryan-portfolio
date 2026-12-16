@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f8f6">
+<title>Ryan Guedes — Engenheiro de Software</title>
+<meta name="description" content="Portfólio de Ryan Guedes, engenheiro de software em Belo Horizonte. Projetos web e mobile com React, React Native e TypeScript.">
+<link rel="icon" href="assets/ryan.svg">
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="sculpture.js" defer></script>
+<link rel="stylesheet" href="marca.css">
+</head>
+<body id="inicio">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.25" y="4.8" width="19.5" height="14.4" rx="3"/><path d="m3.2 6.5 7.6 5.7a2 2 0 0 0 2.4 0l7.6-5.7"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.5 1.5h17a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2ZM5 9.4v9.8h3.1V9.4H5Zm1.5-4.9a1.81 1.81 0 1 0 0 3.62 1.81 1.81 0 0 0 0-3.62ZM10.2 9.4v9.8h3.1V14c0-1.55.67-2.22 1.8-2.22 1.24 0 1.56.92 1.56 2.29v5.13h3.1v-5.63c0-2.86-1-4.43-3.6-4.43-1.38 0-2.43.73-2.97 1.58V9.4Z"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5q0-2-2-2H5Q3 3 3 5v8q0 2 2 2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="asterisk" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7" stroke-width="5" stroke-linecap="butt"/></symbol>
+</svg>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="wrap">
+<a class="brand" href="#inicio" aria-label="Ryan Guedes, início"><img src="assets/ryan.svg" alt="" width="37" height="32">Ryan Guedes</a>
+<nav id="nav" aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a></nav>
+<a href="#contato" class="pill small"><svg><use href="#mail"/></svg>Contato</a>
+<button class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg><use href="#list"/></svg></button>
+</header>
+<main id="conteudo" class="wrap">
+<section class="hero" aria-labelledby="name">
+<div class="intro">
+<p class="eyebrow"><svg><use href="#asterisk"/></svg>Engenheiro de software</p>
+<h1 id="name">Ryan Guedes<span>.</span></h1>
+<p class="bio">Desenvolvo aplicações web e mobile com foco em experiências simples, rápidas e intuitivas.</p>
+<div class="actions">
+<a class="pill solid" href="#projetos">Ver projetos</a>
+<a class="social" href="https://www.linkedin.com/in/ryanguedes/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+</div>
+</div>
+<div class="scene">
+<div class="sculpture"><img src="assets/forma.webp" width="1250" height="1095" alt="Escultura abstrata de um nó formado por discos laranja" draggable="false" fetchpriority="high"><canvas hidden aria-hidden="true"></canvas></div>
+</div>
+</section>
+<section id="projetos" class="block">
+<div class="heading">
+<h2>Projetos selecionados</h2>
+<div class="switch" role="group" aria-label="Visualização dos projetos">
+<button aria-label="Ver em grade" title="Grade" aria-pressed="true" data-mode="grid"><svg><use href="#grid"/></svg></button>
+<button aria-label="Ver em lista" title="Lista" aria-pressed="false" data-mode="list"><svg><use href="#list"/></svg></button>
+</div>
+</div>
+<div id="work" class="projects">
+<button class="project" data-project="noctor" aria-haspopup="dialog">
+<span class="cover noctor" aria-hidden="true"><span class="noctor-logo"><svg viewBox="0 0 68 55"><path stroke="white" d="M5 36 14 17Q19 6 24 17L39 43Q44 52 49 42L63 13M19 42 26 29M42 26 49 12" fill="none" stroke-width="8" stroke-linecap="round"/></svg>Noctor</span></span>
+<span class="project-info"><strong>Noctor</strong><span>Agente de IA e agendamento</span></span><span class="more">Ver projeto</span>
+</button>
+<button class="project" data-project="tennis" aria-haspopup="dialog">
+<span class="cover tennis" aria-hidden="true"><img src="assets/fast.svg" width="168" height="55" alt=""></span>
+<span class="project-info"><strong>Fast Tennis</strong><span>Aplicativo iOS e Android</span></span><span class="more">Ver projeto</span>
+</button>
+<button class="project" data-project="oasis" aria-haspopup="dialog">
+<span class="cover oasis" aria-hidden="true"><span class="oasis-logo"><b>SO</b>studiooasis</span></span>
+<span class="project-info"><strong>Estúdio Oasis</strong><span>Site de serviços e captação de clientes</span></span><span class="more">Ver projeto</span>
+</button>
+</div>
+</section>
+<section id="sobre" class="block split">
+<div><h2>Sobre mim</h2><p class="city"><svg><use href="#pin"/></svg>Belo Horizonte, MG</p></div>
+<div class="text"><p>Sou Ryan, engenheiro de software com foco em front-end e mobile. Comecei no suporte de TI e hoje cuido de produtos desde a arquitetura até a publicação nas lojas.</p>
+<p>Na Fast Tennis, sou responsável pelo front-end web e mobile. Migrei o aplicativo de FlutterFlow para React Native e acompanho como os alunos usam o produto para decidir o que melhorar a cada versão.</p>
+<ul class="tech"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Vue</li></ul></div>
+</section>
+<section id="experiencia" class="block split">
+<h2>Experiência</h2>
+<div class="jobs"></div>
+</section>
+<footer id="contato" class="block">
+<div class="foot-top"><div><h2>Vamos conversar<span>?</span></h2>
+<div class="address"><a href="mailto:ryanguedespf@gmail.com">ryanguedespf@gmail.com</a><button aria-label="Copiar e-mail" title="Copiar e-mail" class="copy"><svg><use href="#copy"/></svg></button><small role="status"></small></div></div>
+<a class="pill" href="https://www.linkedin.com/in/ryanguedes/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg>LinkedIn</a></div>
+<div class="foot-bottom"><span>© 2026 Ryan Guedes</span><a href="#inicio">Voltar ao topo</a></div>
+</footer>
+</main>
+<dialog aria-labelledby="project-name"><div class="modal"><button class="close" aria-label="Fechar projeto" autofocus><svg><use href="#close"/></svg></button><div class="art"></div><article></article></div></dialog>
+</body></html>

@@ -1,0 +1,52 @@
+/* One continuous stroke runs between the two demos. */
+.demo-zone{position:relative;isolation:isolate}
+.signal-field{
+  position:absolute;z-index:-1;pointer-events:none;width:100vw;left:50%;transform:translateX(-50%);inset-block:0;
+  background:radial-gradient(ellipse 50% 24% at 70% 43%,#0f49a83b,transparent),
+             radial-gradient(ellipse 36% 24% at 6% 74%,#14389640,transparent);
+  mask-image:linear-gradient(transparent,#000 9% 92%,transparent);
+}
+.signal-field svg{display:block;width:100%;height:100%;stroke-linecap:round;fill:none}
+.wire{stroke:#427cff;stroke-width:1.2;opacity:.46}
+.pulse{animation:travel 6.4s linear infinite;animation-play-state:paused}
+.demo-zone.in-view .pulse{animation-play-state:running}
+.pulse.mist{stroke:#1e6aff;stroke-width:14;opacity:.3;filter:blur(5px);stroke-dasharray:43 457;animation-delay:.135s}
+.pulse.trail{stroke:#4187ff;stroke-width:2;opacity:.9;stroke-dasharray:37 463;animation-delay:.098s}
+.pulse.glow{stroke:#549cff;stroke-width:6;opacity:.46;stroke-dasharray:19 481}
+.pulse.tip{stroke:#d4fbff;stroke-width:2.2;stroke-dasharray:11 489;animation-delay:-.05s}
+@keyframes travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+.demo-zone .explain{position:relative;isolation:isolate}
+.demo-zone .explain:before{
+  content:'';position:absolute;inset:-6% -9%;z-index:-1;
+  background:linear-gradient(90deg,transparent,#050e1fe5 9% 86%,transparent);
+  mask-image:linear-gradient(transparent,#000 7% 93%,transparent);
+}
+#oasis{border-top-color:transparent}
+.chatbox .chat-top{border:0}
+.chat-progress{display:flex;gap:5px}
+.chat-progress i,.studio-progress i{display:block;flex:1;height:3px;background:#91bfff26;position:relative;overflow:hidden;border-radius:5px}
+.demo-zone .lit{background:#629dff}
+.demo-zone .current-segment{background:#91bfff26;box-shadow:none}
+.current-segment:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#5089ff,#96daff);transform-origin:left;animation:advance var(--beat) linear both}
+@keyframes advance{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.conversation p{position:relative}
+.conversation p.pending:after{
+  content:'';position:absolute;visibility:visible;left:1rem;top:1rem;
+  border-radius:50%;width:6px;height:6px;background:#aed7ff;box-shadow:10px 0 #74b9ff,20px 0 #4384ee;
+  animation:reply var(--beat) linear both;
+}
+.conversation .outbound.pending:after{left:auto;right:36px}
+@keyframes reply{0%,52%{opacity:0}62%,88%{opacity:1;transform:translateY(0)}75%{transform:translateY(-3px)}100%{opacity:0}}
+.conversation .confirmed:before{content:'✓';display:inline-block;margin-right:6px;color:#71ffd4}
+.demo-zone [data-running="false"] :is(.current-segment,.pending):before,
+.demo-zone [data-running="false"] .pending:after{animation-play-state:paused}
+.demo-zone [data-running="false"] .pending:after{visibility:hidden}
+@media(max-width:800px){
+  .signal-field{opacity:.78}
+  .demo-zone .explain:before{inset:-8% -5%}
+  .demo-zone .explain{ text-shadow:0 1px 5px #040b1d}
+}
+@media(prefers-reduced-motion:reduce){
+  .pulse,.conversation .pending:after{display:none}
+  .current-segment:before{animation:none}
+}
