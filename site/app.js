@@ -32,7 +32,7 @@ const data={
  }
 };
 const modal=$('dialog');
-document.querySelectorAll('.project').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('button.project').forEach(b=>b.addEventListener('click',()=>{
  const item=data[b.dataset.project];
  $('.art').replaceChildren(b.querySelector('.cover').cloneNode(true));
  const title=document.createElement('h2');title.id='project-name';title.textContent=b.querySelector('strong').textContent;
@@ -54,8 +54,10 @@ document.querySelectorAll('.project').forEach(b=>b.addEventListener('click',()=>
  }
  modal.showModal();modal.scrollTop=0;
 }));
-$('.close').onclick=()=>modal.close();
-modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+if(modal){
+ $('.close').onclick=()=>modal.close();
+ modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+}
 const jobs=[
  ['Fast Tennis','Engenheiro de software pleno','Fev 2025 – Atual','Cuido do front-end web em Next.js e do aplicativo em React Native. Também participo da definição das APIs, das regras de negócio e das prioridades de cada versão.'],
  ['Fast Tennis','Desenvolvedor front-end júnior','Out 2023 – Fev 2025','Reconstruí o site B2B em Next.js, refatorei o painel administrativo e participei do desenvolvimento do aplicativo em FlutterFlow.'],

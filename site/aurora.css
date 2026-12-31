@@ -1,50 +1,96 @@
+@font-face{
+  font-family:"Barlow Condensed";src:url(assets/barlow-condensed.woff2) format("woff2");
+  font-weight:700;font-display:swap
+}
 body{
-  background:
-    radial-gradient(ellipse 62% 620px at 50% 10px,#102d5f91,transparent 94%),
-    radial-gradient(ellipse 56% 32% at 100% 77%,#0a1b38,transparent),var(--paper)
+  background:radial-gradient(ellipse 56% 32% at 100% 77%,#0a1b38,transparent),var(--paper)
 }
 .hero.aura-hero{
-  display:flex;justify-content:center;isolation:isolate;overflow:hidden;
-  text-align:center;min-height:clamp(540px,44vw,690px);
-  padding:clamp(72px,6.2vw,105px) 0 clamp(122px,10.2vw,178px);
+  display:flex;isolation:isolate;overflow:hidden;
+  min-height:clamp(530px,46vw,670px);
+  padding:clamp(48px,4.8vw,72px) 0 clamp(58px,5.6vw,84px);
+  background:radial-gradient(ellipse 43% 50% at 73% 50%,#123875,transparent);
 }
-.aura-hero .intro{width:min(92%,1140px)}
+.aura-hero .eyebrow{color:#93caff;font:550 clamp(.76rem,1vw,.94rem)/1.3 Geist,sans-serif;letter-spacing:.13em}
+.aura-hero .eyebrow:before{content:"";width:34px;height:2px;background:#569fff}
 .aura-hero .intro h1{
-  margin:0 auto clamp(21px,1.9vw,30px);
-  font-size:clamp(3rem,6.18vw,6.5rem);
-  letter-spacing:-.063em;font-weight:565;line-height:1.055;
+  margin:clamp(19px,1.65vw,26px) 0 clamp(22px,2vw,31px) -.025em;
+  font:700 clamp(4rem,8.6vw,7.85rem)/.9 "Barlow Condensed",Impact,sans-serif;
+  text-transform:uppercase;letter-spacing:-.012em
 }
 .aura-hero .intro h1 span{
-  padding:0 .06em .08em;margin-bottom:-.08em;
-  background-image:linear-gradient(103deg,#a5eaff 3%,#60bcff 28%,#719cff 63%,#afa5ff 98%);
+  background-image:linear-gradient(105deg,#99ddff,#57aaff 45%,#407bff)
 }
 .aura-hero .bio{
-  margin:auto;width:min(100%,34em);text-wrap:balance;
-  color:#bdcfe9;font-size:clamp(1.04rem,1.31vw,1.29rem);line-height:1.58
+  width:min(49%,28em);color:#bdcfe9;font-size:clamp(1rem,1.36vw,1.25rem);line-height:1.58
 }
-.bio a{color:#e6f3ff;text-decoration:underline;text-decoration-color:#719ce575;text-underline-offset:.19em;transition:text-decoration-color .2s,color .2s}
+.bio strong,.bio a{color:#edf5ff;font-weight:540}
+.bio a{text-decoration:underline;text-decoration-color:#719ce575;text-underline-offset:.19em;transition:text-decoration-color .2s,color .2s}
 .bio a:hover,.bio a:focus-visible{color:#9ddcff;text-decoration-color:currentColor}
-.aura-hero .actions{justify-content:center;margin-top:clamp(26px,2.3vw,38px)}
 .aura-hero .pill.solid{padding-inline:23px;gap:14px}
 .aura-hero .pill.solid svg{transition:transform .25s}
 .aura-hero .pill.solid:hover svg{transform:translateY(3px)}
-.aura{
-  display:block;position:absolute;inset:0;pointer-events:none;z-index:0;
-  background:radial-gradient(ellipse 37% 49% at 0% 56%,#0b62c838,transparent),
-    radial-gradient(ellipse 38% 47% at 99% 52%,#3e49db30,transparent),
-    radial-gradient(ellipse 51% 16% at 50% 87%,#1047bf25,transparent);
-  mask-image:linear-gradient(transparent,black 13% 89%,transparent);
+
+.portrait{position:absolute;pointer-events:none}
+.portrait{
+  left:calc(50% + min(22vw,310px));bottom:0;transform:translateX(-46%);
+  height:min(94%,625px);aspect-ratio:1120/1034;
+  mask-image:linear-gradient(black 72%,transparent 99%)
 }
-.aura canvas{display:block;width:100%;height:100%}
-@media (max-width:700px){
-  .hero.aura-hero{min-height:0;padding:65px 0 131px}
-  .aura-hero .intro{width:90%}
-  .aura-hero .intro h1{font-size:clamp(2.38rem,11vw,3.55rem);line-height:1.04;letter-spacing:-.056em;margin-bottom:21px}
-  .aura-hero .intro h1 span{max-width:9em;text-wrap:balance}
-  .aura-hero .bio{font-size:clamp(.98rem,3.98vw,1.08rem);max-width:28em;line-height:1.55}
+.portrait:before,.portrait:after{content:"";position:absolute;inset:0;z-index:0}
+.portrait:before{
+  clip-path:polygon(38% 4%,55% 4%,21% 94%,4% 94%);
+  background:linear-gradient(180deg,transparent 4%,#2869e970 38%,#398fff40 76%,transparent 96%)
+}
+.portrait:after{
+  clip-path:polygon(66% 10%,83% 10%,49% 100%,32% 100%);
+  background:linear-gradient(180deg,transparent 10%,#2a69ea82 42%,#1b4bc84d 80%,transparent 98%)
+}
+.portrait img{
+  position:relative;z-index:1;display:block;height:100%;width:auto;margin:0 auto;
+  filter:drop-shadow(-6px 4px 28px #4f9dff2e);
+  mask-image:linear-gradient(to left,transparent 0%,black 6%)
+}
+
+/* Os cards são links: a seta indica se abrem outro site ou descem na página. */
+.projects:not(.list) a.project .project-info strong:after{content:"↗";font-size:1.15rem;font-weight:500}
+.projects:not(.list) a.project[href^="#"] .project-info strong:after{content:"↓"}
+
+.values-lead{margin-top:15px;max-width:17em;color:var(--muted);line-height:1.5;letter-spacing:-.015em}
+.values{list-style:none;margin:0;padding:0;counter-reset:value}
+.values li{
+  display:grid;grid-template-columns:3.3rem 1fr;padding:24px 0;
+  border-bottom:1px solid var(--stroke);counter-increment:value
+}
+.values li:first-child{padding-top:0}
+.values li:last-child{border:0;padding-bottom:0}
+.values li:before{
+  content:counter(value,decimal-leading-zero);padding-top:.45em;
+  color:var(--accent);font-size:.94rem;font-variant-numeric:tabular-nums;letter-spacing:.03em
+}
+.values h3{font-size:1.38rem;font-weight:550;letter-spacing:-.035em}
+.values p{grid-column:2;max-width:42em;margin-top:6px;color:var(--muted);line-height:1.55;letter-spacing:-.02em}
+
+@media(max-width:1050px){
+  .portrait{left:calc(50% + 28vw)}
+}
+@media(max-width:700px){
+  .values-lead{margin-top:10px;max-width:none}
+  .values li{grid-template-columns:2.6rem 1fr;padding:20px 0}
+  .values h3{font-size:1.25rem}
+  .hero.aura-hero{
+    min-height:0;padding:min(68vw,333px) 0 44px;
+    background:radial-gradient(ellipse 80% 29% at 63% 29%,#113f84,transparent)
+  }
+  .portrait{
+    top:12px;bottom:auto;left:50%;height:min(112vw,540px);transform:translateX(-48%);
+    mask-image:linear-gradient(black 42%,transparent 64%)
+  }
+  .aura-hero .eyebrow{font-size:.73rem}
+  .aura-hero .intro h1{font-size:min(16.2vw,5.8rem);margin-block:15px 20px}
+  .aura-hero .bio{width:100%;max-width:32em;font-size:1rem;line-height:1.55}
   .aura-hero .pill.solid{padding-inline:17px;gap:9px}
   .aura-hero .actions a{min-height:47px}
-  .aura{background:radial-gradient(ellipse 86% 32% at 50% 88%,#1047bf35,transparent)}
 }
 @media(max-width:365px){
   .aura-hero .actions a,.aura-hero .actions .pill{padding-inline:12px;font-size:.86rem}

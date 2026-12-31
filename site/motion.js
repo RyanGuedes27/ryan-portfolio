@@ -33,7 +33,7 @@
     ],{duration:540,delay:delay+530});
   }
   all('.intro > *').forEach((element,i)=>enter(element,i*48));
-  const visual = one('.aura') || one('.core');
+  const visual = one('.core');
   if(visual) enter(visual,0,8);
   satellites.forEach((link,i)=>{
     enter(link.querySelector('svg'),50*i,10);
@@ -50,12 +50,12 @@
         else enter(el);
       }
     },{threshold:.05});
-    all('#work, .explain, .chatbox, .studio-deck, #sobre, #experiencia, .foot-top').forEach(el=>reveals.observe(el));
+    all('#work, .explain, .chatbox, .studio-deck, #sobre, #valores, #experiencia, .foot-top').forEach(el=>reveals.observe(el));
   }
   all('[data-mode]').forEach(b=>b.addEventListener('click',()=>{
     all('.project').forEach((card,i)=>enter(card,45*i,8));
   }));
-  all('.project').forEach(b=>b.addEventListener('click',()=>enter(one('dialog .modal'),0,10)));
+  all('button.project').forEach(b=>b.addEventListener('click',()=>enter(one('dialog .modal'),0,10)));
   all('.jobs details').forEach(el=>el.addEventListener('toggle',()=>{
     if (el.open) enter(el.querySelector('p'),0,6);
   }));
