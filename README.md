@@ -10,7 +10,7 @@ site/               páginas, estilos, scripts e imagens
   index.html        página principal
   claro.html        variação clara (não linkada na home)
   rede.html         variação "rede" (não linkada na home)
-  assets/           imagens, fonte Geist e ícones
+  assets/           imagens, fontes Geist e Barlow Condensed e ícones
 infra/template.yaml CloudFormation: S3 + CloudFront + certificado + DNS
 scripts/deploy.sh   cria/atualiza a infra e envia o site
 ```
